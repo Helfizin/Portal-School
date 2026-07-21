@@ -1,0 +1,226 @@
+:root{
+    --fundo-principal:linear-gradient(135deg, #008caf 0%, #023581 50%, #000c2e 100%);
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: rgb(0, 26, 255);
+    background-image:   radial-gradient(circle at 20% 80%, #001c2c 5%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, #00a2ff 3%, transparent 50%);
+ 
+
+     min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+section{
+    width: 90%;
+    height: auto;
+    border-radius: 14px;
+    background: url(../img/fundo.png);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    box-shadow: 0 20px 50px rgb(0, 0, 0);
+}
+
+section .texto{
+    width: 500px;
+    height: 500px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+     
+    
+  
+   
+}
+
+section .texto .logo{
+    width: 150px;
+    height: 150px;
+    display: flex;
+    color: rgba(32, 221, 255, 0.486);
+     font-size: 50px;
+      font-weight: 900px;
+    letter-spacing: 0.5px;
+    
+     
+     
+}
+
+ 
+section .texto .welcome h1{
+    margin:10px ;
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: 45px;
+      font-weight: 900px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.89);
+}
+section .texto .divider{
+    width: 200px;
+    height: 5px;
+    margin: 3px;
+    margin-left: 40px;
+     background-color: rgba(245, 238, 238, 0.767);
+     border: none;
+}
+
+
+section .texto .welcome p{
+    text-align: center;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.671);
+    margin-top: 30px
+}
+
+section .texto .welcome .btn-mais{
+    width: 150px;
+    height: 40px;
+    border: none;
+    background: linear-gradient(135deg, #20d1fd 0%, #002358 50%, #0044ffcc 100%);
+    color: white;
+    font-weight: 700px;
+    font-size: 16px;
+    margin-top: 40px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.5s;
+}
+
+section .texto .welcome .btn-mais:hover{
+    color: rgba(255, 255, 255, 0.418);
+    
+
+}
+
+.btn-ligar{
+    width: 100px;
+    height: 60px;
+    border: none;
+    
+    background-color:rgba(32, 221, 255, 0.486);
+    font-weight: 700px;
+    font-size: 16px;
+    margin-top: 45px;
+    cursor: pointer;
+    margin-left: 60px;
+    border-radius: 86px;
+    transition: 1s;
+}
+
+.btn-ligar:hover{
+         transform: scale(1.1);
+}
+section #LoginBox{
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.9);
+    transition: 0.4s;
+}
+
+section #LoginBox.ativo{
+opacity: 1;
+visibility: visible;
+transform: scale(1);
+}
+section .login{
+    width: 400px;
+    height: 500px;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 247, 255, 0.171);
+    background: linear-gradient(135deg, #008caf23 10%, #02358149 50%, #00175560 100%);
+   align-items: center;
+   justify-content:center ;
+   justify-items: center;
+}
+
+section .login .entrar h1{
+    margin-top: 30px;
+    font-size: 40px;
+    color: rgba(255, 255, 255, 0.678);
+
+}
+
+section .login .input{
+    width: 300px;
+    height: 90px;
+    padding: 10px;
+    margin-top: 20px;
+    
+    
+}
+
+section .login .input p{
+    margin-bottom: 8px;
+    color: rgba(255, 255, 255, 0.555);
+}
+
+section .login .input input{
+    width: 100%;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    outline: none;
+    box-shadow: 0 0px 15px rgba(2, 228, 228, 0.87);
+    transition:  0.6s ;
+    background: rgba(243, 236, 236, 0.801);
+    color: rgba(78, 78, 78, 0.959);
+    
+}
+ 
+    
+#btnEntrar{
+    width: 380px;
+    height: 110px;
+    padding: 23px 15px;
+    margin-top: 20px;
+    display: flex;
+    
+     
+}
+#btnEntrar button{
+    width: 160px;
+    padding: 12px 12px;
+    margin: 10px;
+     border: none;
+     border-radius: 4px;
+     background: linear-gradient(135deg, #2bd5ff 0%, #023581 50%, #0044ff 100%);
+     cursor: pointer;
+     font-weight: 900px;
+     text-decoration: none;
+     font-size: 16px;
+     text-decoration: none;
+     font-size: 16px;
+     color: white;
+    transition: 0.5s
+      
+}
+
+#btnEntrar button:hover{
+  transform: translateY(-8px);
+  color: rgba(255, 255, 255, 0.644);
+    
+}
+
+.link a{
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}

@@ -1,0 +1,113 @@
+/* ==========================================================================
+   SISTEMA DE RESPONSIVIDADE COMPLETO (MOBILE-FIRST & BREAKPOINTS)
+   ========================================================================== */
+
+/* 💻 Telas Grandes e Desktops Ultra-Wide (Ajustes de respiro) */
+@media (min-width: 1200px) {
+   
+}
+
+/* 📐 Tablets e Telas Médias (De 769px até 1024px) */
+@media (max-width: 1024px) {
+
+    section .texto{
+                padding: 0px 49px;
+                
+            }
+            selection {
+                
+                flex-direction: column;
+            }
+            section{
+               
+                height: auto;
+                margin-top: 60px;
+                flex-direction: column;
+                border-radius: 14px;
+                margin-bottom: 50px;
+          }
+
+              
+section .texto .welcome .btn-mais{
+   
+    margin-left: 50px;
+    
+    justify-content: center;
+}
+.btn-ligar{
+    margin-left: 140px;
+    
+    justify-content: center;
+}
+
+          
+         
+   
+}
+
+/* 📱 Tablets na Vertical e Smartphones Grandes (De 481px até 768px) */
+@media (max-width: 768px) {
+    body{
+         
+        overflow-y: auto; /* Permite rolar a página em telas menores */
+        padding: 1px;
+        align-items: flex-start; /* Evita que o card quebre no topo */
+        overflow-x: none;
+    }
+
+      
+
+    
+    section .texto .welcome {
+         
+        margin-left: 0px;
+       
+        margin-top: 30px
+    }
+    
+    section .login {
+        
+           padding: 20px 15px;
+        
+    }
+    section .texto{
+        
+               margin-bottom: 100px;
+            }
+    
+section .texto .welcome .btn-mais{
+   
+    margin-left: 50px;
+    
+    justify-content: center;
+}
+.btn-ligar{
+      
+    
+    justify-content: center;
+}
+    section{
+
+       margin-top: 30px;
+       margin-bottom: 50px;
+        height: auto;
+        overflow-x: none;
+        flex-direction: column;
+        border-radius: 14px;
+        align-items: flex-start; /* Evita que o card quebre no topo */
+
+         
+      
+  }
+
+  
+
+    
+}
+
+/* 📱 Smartphones Pequenos (Até 480px) */
+@media (max-width: 480px) {
+   
+    
+    
+}
