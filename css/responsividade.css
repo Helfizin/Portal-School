@@ -105,9 +105,39 @@ section .texto .welcome .btn-mais{
     
 }
 
-/* 📱 Smartphones Pequenos (Até 480px) */
-@media (max-width: 480px) {
-   
-    
-    
+ /* ----- Celulares muito pequenos (≤ 360px) ----- */
+@media (max-width: 360px) {
+    section .texto .welcome h1 {
+        font-size: 22px;
+    }
+
+    section .login .entrar h1 {
+        font-size: 24px;
+    }
+
+    section .texto .welcome .btn-mais {
+        width: 120px;
+        font-size: 13px;
+    }
+
+    #btnEntrar button {
+        max-width: 100%;
+        font-size: 14px;
+    }
+}
+
+/* ----- Telas muito grandes (≥ 1400px) ----- */
+@media (min-width: 1400px) {
+    section {
+        max-width: 1300px;
+        padding: 70px;
+    }
+
+    section .texto {
+        width: 550px;
+    }
+
+    section .login {
+        width: 420px;
+    }
 }
